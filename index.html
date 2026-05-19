@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيديو ستيشن - الرئيسية</title>
+    <!-- Bootstrap RTL CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top mb-4">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <i class="fas fa-play-circle me-2 fs-3 text-danger"></i> 
+            <span>فيديو ستيشن</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="target" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html"><i class="fas fa-home me-1"></i>الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><i class="fas fa-list me-1"></i>التصنيفات</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="upload.html"><i class="fas fa-upload me-1"></i>رفع فيديو</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dashboard.html"><i class="fas fa-chart-line me-1"></i>لوحة التحكم</a>
+                </li>
+            </ul>
+            <div class="d-flex align-items-center">
+                <form class="d-flex me-3">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="ابحث عن فيديو..." aria-label="Search">
+                    <button class="btn btn-outline-light btn-sm" type="submit"><i class="fas fa-search"></i></button>
+                </form>
+                <a href="login.html" class="btn btn-danger btn-sm"><i class="fas fa-user me-1"></i>دخول</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<div class="container mb-5">
+    <h3 class="mb-4 fw-bold"><i class="fas fa-fire me-2 text-danger"></i> الفيديوهات الشائعة</h3>
+    
+    <div class="row g-4">
+        <!-- Video Card 1 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=1" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">12:34</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">أفضل تقنيات الذكاء الاصطناعي في 2024 وكيف ستغير العالم</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">تكنولوجيا</span>
+                            <span><i class="far fa-clock me-1"></i> منذ يومين</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 1.2M مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Video Card 2 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=2" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">08:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">ملخص مباراة القمة وأهم الأهداف</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">رياضة</span>
+                            <span><i class="far fa-clock me-1"></i> منذ 5 ساعات</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 850K مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Video Card 3 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=3" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">45:00</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">كورس تعلم البرمجة من الصفر للمبتدئين - الدرس الأول</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">تعليمي</span>
+                            <span><i class="far fa-clock me-1"></i> منذ أسبوع</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 250K مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Video Card 4 -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=4" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">10:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">أجمل الأماكن السياحية التي يمكنك زيارتها هذا العام</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">ترفيه</span>
+                            <span><i class="far fa-clock me-1"></i> منذ شهر</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 500K مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Add more cards to fill the grid -->
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=5" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">05:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">مراجعة شاملة لأحدث الهواتف الذكية في الأسواق</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">تكنولوجيا</span>
+                            <span><i class="far fa-clock me-1"></i> منذ يوم</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 300K مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=6" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">15:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">تغطية حصرية لمعرض السيارات الدولي 2024</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">ترفيه</span>
+                            <span><i class="far fa-clock me-1"></i> منذ 3 أيام</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 420K مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=7" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">22:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">كيف تبدأ مشروعك الخاص بأقل التكاليف؟ دليلك الشامل</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">تعليمي</span>
+                            <span><i class="far fa-clock me-1"></i> منذ أسبوعين</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 890K مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+            <div class="card video-card">
+                <a href="video.html" class="text-decoration-none">
+                    <div class="video-thumbnail-container">
+                        <img src="https://picsum.photos/400/225?random=8" class="video-thumbnail" alt="Video Thumbnail">
+                        <span class="video-duration">03:50</span>
+                    </div>
+                    <div class="video-info">
+                        <h5 class="video-title">أجمل أهداف دوري أبطال أوروبا هذا الموسم 2024</h5>
+                        <div class="video-meta mb-2">
+                            <span class="category-badge">رياضة</span>
+                            <span><i class="far fa-clock me-1"></i> منذ 10 ساعات</span>
+                        </div>
+                        <div class="video-meta">
+                            <span><i class="fas fa-eye me-1"></i> 1.5M مشاهدة</span>
+                            <span class="btn btn-sm btn-outline-danger px-3 watch-btn"><i class="fas fa-play me-1"></i> شاهد</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
